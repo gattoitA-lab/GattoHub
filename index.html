@@ -4516,7 +4516,7 @@ const ActionButtons = ({
     },
     arcade: {
       label: t.arcadeBtn,
-      target: gdLink
+      target: large ? "https://gattoita-lab.github.io/BlockWorld/" : gdLink
     },
     community: {
       label: t.communityBtn,
@@ -63294,4 +63294,74 @@ const millisecondsToSeconds = milliseconds => milliseconds / 1000;
 })();
 </script>
 
+<style>
+#gh-beat-ov{position:fixed;inset:0;z-index:120;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(0,0,0,.78);backdrop-filter:blur(6px)}
+#gh-beat-ov.on{display:flex}
+#gh-beat-box{position:relative;width:100%;max-width:460px;background:linear-gradient(160deg,#0c0f0c,#080808);border:1px solid rgba(0,255,102,.35);border-radius:24px;padding:32px 26px 26px;color:#e4e4e7;font:15px/1.5 Manrope,system-ui,sans-serif;box-shadow:0 30px 80px rgba(0,0,0,.7),0 0 40px rgba(0,255,102,.12);text-align:center;animation:gh-beat-in .25s ease-out}
+@keyframes gh-beat-in{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:none}}
+#gh-beat-x{position:absolute;top:12px;right:14px;width:36px;height:36px;border:0;border-radius:999px;background:rgba(255,255,255,.06);color:#a1a1aa;font:400 22px/1 Manrope,system-ui,sans-serif;cursor:pointer}
+#gh-beat-x:hover{background:rgba(255,255,255,.12);color:#fff}
+.gh-beat-kicker{display:inline-block;font:700 10px/1 "JetBrains Mono",monospace;letter-spacing:.28em;text-transform:uppercase;color:#00FF66}
+#gh-beat-box h2{margin:12px 0 8px;font:800 24px/1.2 Outfit,system-ui,sans-serif;color:#fff}
+#gh-beat-box p{margin:0 0 22px;color:#a1a1aa;font-size:14px}
+.gh-beat-actions{display:flex;flex-direction:column;gap:10px}
+.gh-beat-btn{display:flex;align-items:center;justify-content:center;gap:8px;padding:14px 20px;border-radius:999px;border:1px solid rgba(0,255,102,.5);color:#00FF66;text-decoration:none;font:700 12px/1 "JetBrains Mono",monospace;letter-spacing:.16em;text-transform:uppercase;transition:background-color .25s,box-shadow .25s,transform .25s}
+.gh-beat-btn:hover{background:rgba(0,255,102,.1);box-shadow:0 0 25px rgba(0,255,102,.3);transform:translateY(-1px)}
+.gh-beat-btn.primary{background:#00FF66;border-color:#00FF66;color:#050505}
+.gh-beat-btn.primary:hover{background:#00FF66;box-shadow:0 0 30px rgba(0,255,102,.5)}
+</style>
+<div id="gh-beat-ov" role="dialog" aria-modal="true" aria-labelledby="gh-beat-title" aria-hidden="true">
+  <div id="gh-beat-box">
+    <button id="gh-beat-x" type="button" aria-label="Chiudi">×</button>
+    <span class="gh-beat-kicker">Beat Rumble</span>
+    <h2 id="gh-beat-title">Dove vuoi giocare a questo gioco?</h2>
+    <p>Scegli come iniziare: subito nel browser oppure scaricando il file HTML.</p>
+    <div class="gh-beat-actions">
+      <a class="gh-beat-btn primary" href="https://gattoita-lab.github.io/beat-rumble/" target="_blank" rel="noopener noreferrer">Gioca Online</a>
+      <a class="gh-beat-btn" href="https://drive.google.com/drive/folders/1WawXefMIW6tVjkPUk5o0nTDFqSgu5cP5" target="_blank" rel="noopener noreferrer">Scarica Html</a>
+    </div>
+  </div>
+</div>
+<script>
+(function () {
+  var ov = document.getElementById("gh-beat-ov");
+  if (!ov) return;
+  var x = document.getElementById("gh-beat-x");
+  var last = null;
+  function open(from) {
+    last = from || document.activeElement;
+    ov.classList.add("on");
+    ov.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+    var p = ov.querySelector(".gh-beat-btn.primary");
+    if (p) { try { p.focus({ preventScroll: true }); } catch (_) { p.focus(); } }
+  }
+  function close() {
+    ov.classList.remove("on");
+    ov.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+    if (last && last.focus) { try { last.focus({ preventScroll: true }); } catch (_) {} }
+  }
+  var DRIVE = "1WawXefMIW6tVjkPUk5o0nTDFqSgu5cP5";
+  var ONLINE = "gattoita-lab.github.io/beat-rumble";
+  document.addEventListener("click", function (e) {
+    var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+    if (!a || ov.contains(a)) return;
+    var h = a.getAttribute("href") || "";
+    if (h.indexOf(DRIVE) >= 0 || h.indexOf(ONLINE) >= 0) {
+      e.preventDefault();
+      e.stopPropagation();
+      open(a);
+    }
+  }, true);
+  ov.addEventListener("click", function (e) { if (e.target === ov) close(); });
+  x.addEventListener("click", close);
+  Array.prototype.forEach.call(ov.querySelectorAll(".gh-beat-btn"), function (b) {
+    b.addEventListener("click", function () { setTimeout(close, 150); });
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && ov.classList.contains("on")) close();
+  });
+})();
+</script>
 </body></html>
