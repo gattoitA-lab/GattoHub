@@ -63370,4 +63370,669 @@ const millisecondsToSeconds = milliseconds => milliseconds / 1000;
   });
 })();
 </script>
+
+<!-- GH-XMAS-START -->
+<style id="gh-xmas-css">
+/* GattoHub - tema di Natale 2026. Tutto qui dentro vale solo con html.gh-xmas. */
+html.gh-xmas{
+  --x-red:#e63946;--x-red-2:#ff5a5f;--x-gold:#ffd24a;--x-gold-2:#ffe9a8;--x-gold-3:#ffb347;
+  --x-green:#2fbf71;--x-pine:#06140d;--x-pine-2:#081811;--x-pine-3:#0a1c13;--x-cream:#fff7e6;
+  --gh-xmas-ribbon-h:38px;
+}
+html.gh-xmas body{background:var(--x-pine)}
+html.gh-xmas ::selection{background:rgba(255,210,74,.35);color:#fff}
+html.gh-xmas #root>div{
+  background-color:var(--x-pine)!important;
+  background-image:
+    radial-gradient(900px 520px at 88% -6%,rgba(230,57,70,.16),transparent 62%),
+    radial-gradient(820px 480px at 4% 14%,rgba(47,191,113,.14),transparent 60%),
+    radial-gradient(700px 500px at 50% 105%,rgba(255,210,74,.08),transparent 60%)!important;
+}
+/* accento verde neon -> oro di Natale */
+html.gh-xmas [class~="text-[#00FF66]"]{color:var(--x-gold)!important}
+html.gh-xmas [class~="text-[#00FF66]/80"]{color:rgba(255,210,74,.8)!important}
+html.gh-xmas [class~="text-[#050505]"]{color:#151006!important}
+html.gh-xmas [class~="bg-[#00FF66]"]{background-color:var(--x-gold)!important}
+html.gh-xmas [class~="bg-[#00FF66]/10"]{background-color:rgba(255,210,74,.10)!important}
+html.gh-xmas [class~="bg-[#00FF66]/5"]{background-color:rgba(255,210,74,.06)!important}
+html.gh-xmas [class~="bg-[#00FF66]/30"]{background-color:rgba(255,210,74,.30)!important}
+html.gh-xmas [class~="border-[#00FF66]"]{border-color:var(--x-gold)!important}
+html.gh-xmas [class~="border-[#00FF66]/20"]{border-color:rgba(255,210,74,.20)!important}
+html.gh-xmas [class~="border-[#00FF66]/25"]{border-color:rgba(255,210,74,.25)!important}
+html.gh-xmas [class~="border-[#00FF66]/30"]{border-color:rgba(255,210,74,.30)!important}
+html.gh-xmas [class~="border-[#00FF66]/40"]{border-color:rgba(255,210,74,.42)!important}
+html.gh-xmas [class~="border-[#00FF66]/50"]{border-color:rgba(255,210,74,.52)!important}
+html.gh-xmas [class~="border-[#00FF66]/60"]{border-color:rgba(255,210,74,.62)!important}
+html.gh-xmas [class~="fill-[#00FF66]"]{fill:var(--x-gold)!important}
+html.gh-xmas [class~="hover:text-[#00FF66]"]:hover{color:var(--x-gold)!important}
+html.gh-xmas [class~="hover:bg-[#00FF66]/10"]:hover{background-color:rgba(255,210,74,.12)!important}
+html.gh-xmas [class~="hover:border-[#00FF66]"]:hover{border-color:var(--x-gold)!important}
+html.gh-xmas [class~="hover:border-[#00FF66]/40"]:hover{border-color:rgba(255,210,74,.45)!important}
+html.gh-xmas [class~="hover:border-[#00FF66]/50"]:hover{border-color:rgba(255,210,74,.55)!important}
+html.gh-xmas [class~="focus:border-[#00FF66]/60"]:focus{border-color:rgba(255,210,74,.62)!important}
+html.gh-xmas [class~="focus-visible:outline-[#00FF66]"]:focus-visible{outline-color:var(--x-gold)!important}
+html.gh-xmas [class*="hover:shadow-[0_0_"]:hover{box-shadow:0 0 34px rgba(255,210,74,.38),0 10px 30px rgba(0,0,0,.35)!important}
+html.gh-xmas [class~="shadow-[0_0_30px_rgba(0,255,102,0.45)]"]{box-shadow:0 0 30px rgba(255,210,74,.45)!important}
+html.gh-xmas [class~="shadow-[0_0_60px_rgba(0,255,102,0.12)]"]{box-shadow:0 0 60px rgba(255,210,74,.16)!important}
+/* sfondi scuri -> verde pino notte */
+html.gh-xmas [class~="bg-[#050505]"]{background-color:var(--x-pine)!important}
+html.gh-xmas [class~="bg-[#050505]/90"]{background-color:rgba(6,20,13,.92)!important}
+html.gh-xmas [class~="bg-[#050505]/60"]{background-color:rgba(6,20,13,.74)!important}
+html.gh-xmas [class~="bg-[#080808]"]{background-color:var(--x-pine-2)!important}
+html.gh-xmas [class~="bg-[#0a0a0a]"]{background-color:var(--x-pine-3)!important}
+html.gh-xmas [class~="bg-black/70"]{background-color:rgba(4,14,9,.78)!important}
+html.gh-xmas [class~="from-[#0a0a0a]"]{--tw-gradient-from:var(--x-pine-3) var(--tw-gradient-from-position)!important;--tw-gradient-to:rgb(10 28 19/0) var(--tw-gradient-to-position)!important;--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)!important}
+html.gh-xmas .text-outline-neon{-webkit-text-stroke-color:rgba(255,210,74,.62)}
+html.gh-xmas .kbd{color:var(--x-gold);border-color:rgba(255,210,74,.3)}
+html.gh-xmas .glass{background:rgba(255,210,74,.035);border-color:rgba(255,210,74,.16)}
+html.gh-xmas #root header.fixed{top:var(--gh-xmas-ribbon-h,38px)!important;border-bottom-color:rgba(255,210,74,.22)!important;box-shadow:0 10px 34px rgba(0,0,0,.35)}
+html.gh-xmas a[data-testid="nav-logo-link"]{position:relative}
+html.gh-xmas a[data-testid="nav-logo-link"]::after{
+  content:"";position:absolute;left:8px;top:-15px;width:28px;height:28px;pointer-events:none;z-index:2;
+  transform:rotate(10deg);transform-origin:50% 100%;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M13 45C12 27 28 9 49 8c-8 9-12 23-11 37z' fill='%23e02b2b'/%3E%3Cpath d='M13 45C12 31 21 16 37 10c-11 9-16 21-16 35z' fill='%23b51c1c' opacity='.65'/%3E%3Cpath d='M41 15c4-5 12-6 17-2 2 4-2 8-7 8-4 1-8-2-10-6z' fill='%23e02b2b'/%3E%3Ccircle cx='54' cy='14' r='7.5' fill='%23fff8ee'/%3E%3Crect x='6' y='41' width='47' height='12' rx='6' fill='%23fff8ee'/%3E%3Crect x='6' y='48' width='47' height='5' rx='2.5' fill='%23e8dfd0'/%3E%3C/svg%3E") center/contain no-repeat;
+  filter:drop-shadow(0 2px 4px rgba(0,0,0,.55));
+}
+html.gh-xmas svg path[stroke="#00FF66"]{stroke:var(--x-gold)!important}
+html.gh-xmas svg path[fill="rgba(0,255,102,0.35)"]{fill:rgba(255,210,74,.35)!important}
+html.gh-xmas svg path[fill="rgba(0,255,102,0.10)"]{fill:rgba(255,210,74,.10)!important}
+html.gh-xmas svg path[fill="rgba(0,255,102,0.18)"]{fill:rgba(255,210,74,.18)!important}
+/* cubi voxel: da verdi a oro */
+html.gh-xmas [data-testid="hero-voxel-scene"]{filter:hue-rotate(-100deg) saturate(1.28) brightness(1.06)}
+html.gh-xmas [data-testid="hero-voxel-scene"] [class~="border-[#00FF66]/50"]{border-color:rgba(0,255,102,.5)!important}
+html.gh-xmas [data-testid="hero-voxel-scene"] [class~="bg-[#00FF66]/10"]{background-color:rgba(0,255,102,.10)!important}
+/* modali e pulsanti extra: oro e pino */
+html.gh-xmas #gh-install-btn{border-color:rgba(255,210,74,.5);background:rgba(6,20,13,.94);color:var(--x-gold);box-shadow:0 0 24px rgba(255,210,74,.25)}
+html.gh-xmas #gh-install-btn:hover{background:var(--x-gold);color:#151006}
+html.gh-xmas #gh-install-ov,html.gh-xmas #gh-beat-ov{background:rgba(2,9,5,.8)}
+html.gh-xmas #gh-install-box{background:linear-gradient(160deg,#0c2016,#07130d);border-color:rgba(255,210,74,.34);color:#e9e4d4}
+html.gh-xmas #gh-install-box h2{color:var(--x-cream)}
+html.gh-xmas #gh-install-box p{color:#b9b6a6}
+html.gh-xmas #gh-install-box .gh-row{background:rgba(255,210,74,.05)}
+html.gh-xmas #gh-install-box .gh-row.on{border-color:rgba(255,210,74,.5);background:rgba(255,210,74,.08)}
+html.gh-xmas #gh-install-box button{background:var(--x-gold);color:#151006}
+html.gh-xmas #gh-beat-box{background:linear-gradient(160deg,#0d2116,#07130d);border-color:rgba(255,210,74,.4);box-shadow:0 30px 80px rgba(0,0,0,.7),0 0 40px rgba(255,210,74,.14);color:#e9e4d4}
+html.gh-xmas .gh-beat-kicker{color:var(--x-gold)}
+html.gh-xmas #gh-beat-box h2{color:var(--x-cream)}
+html.gh-xmas #gh-beat-box p{color:#b9b6a6}
+html.gh-xmas .gh-beat-btn{border-color:rgba(255,210,74,.5);color:var(--x-gold)}
+html.gh-xmas .gh-beat-btn:hover{background:rgba(255,210,74,.1);box-shadow:0 0 25px rgba(255,210,74,.3)}
+html.gh-xmas .gh-beat-btn.primary{background:var(--x-gold);border-color:var(--x-gold);color:#151006}
+html.gh-xmas .gh-beat-btn.primary:hover{box-shadow:0 0 30px rgba(255,210,74,.5)}
+
+/* ---------- nastro in cima ---------- */
+#gh-xmas-ribbon{
+  position:sticky;top:0;z-index:59;height:38px;display:flex;align-items:center;justify-content:center;gap:10px;
+  padding:0 12px;white-space:nowrap;overflow:hidden;
+  background:linear-gradient(90deg,#7c1322 0%,#b91c2c 24%,#1c6b40 50%,#b91c2c 76%,#7c1322 100%);
+  background-size:180% 100%;animation:gh-xm-ribbon 14s ease-in-out infinite alternate;
+  border-bottom:1px solid rgba(255,210,74,.55);box-shadow:0 2px 18px rgba(0,0,0,.45);
+  color:var(--x-cream);font:700 11px/1 "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;
+}
+#gh-xmas-ribbon b{color:var(--x-gold)}
+#gh-xmas-ribbon .gh-xr-short{display:none}
+#gh-xmas-ribbon .gh-xr-end{padding-left:12px;margin-left:2px;border-left:1px solid rgba(255,247,230,.35);opacity:.85;font-weight:500}
+@keyframes gh-xm-ribbon{from{background-position:0% 50%}to{background-position:100% 50%}}
+
+/* ---------- neve ---------- */
+#gh-xmas-snow{position:fixed;inset:0;width:100vw;height:100vh;z-index:55;pointer-events:none;display:block}
+
+/* ---------- lucine sotto la barra ---------- */
+#gh-xmas-lights{position:fixed;left:0;right:0;top:calc(var(--gh-xmas-ribbon-h,38px) + 73px);height:18px;z-index:49;pointer-events:none;overflow:hidden}
+#gh-xmas-lights::before,#gh-xmas-lights::after{content:"";position:absolute;left:0;right:0;top:0;height:18px;background-repeat:repeat-x}
+#gh-xmas-lights::before{
+  background-image:
+    radial-gradient(circle at 14px 7px,#ff4d4d 0 3px,rgba(255,77,77,.5) 4px,transparent 8px),
+    radial-gradient(circle at 70px 7px,#2fbf71 0 3px,rgba(47,191,113,.5) 4px,transparent 8px),
+    linear-gradient(rgba(255,210,74,.5),rgba(255,210,74,.5));
+  background-size:112px 18px,112px 18px,112px 2px;
+  animation:gh-xm-tw1 2s ease-in-out infinite alternate;
+}
+#gh-xmas-lights::after{
+  background-image:
+    radial-gradient(circle at 42px 7px,#ffd24a 0 3px,rgba(255,210,74,.55) 4px,transparent 8px),
+    radial-gradient(circle at 98px 7px,#fff7e6 0 3px,rgba(255,247,230,.55) 4px,transparent 8px);
+  background-size:112px 18px;
+  animation:gh-xm-tw2 2s ease-in-out infinite alternate;
+}
+@keyframes gh-xm-tw1{from{opacity:1}to{opacity:.28}}
+@keyframes gh-xm-tw2{from{opacity:.28}to{opacity:1}}
+
+/* ---------- pulsante musica ---------- */
+#gh-xmas-music{
+  position:fixed;left:20px;bottom:78px;z-index:61;display:inline-flex;align-items:center;gap:7px;
+  padding:10px 15px;border-radius:999px;border:1px solid rgba(255,210,74,.55);background:rgba(6,20,13,.92);
+  color:var(--x-gold);font:700 10px/1 "JetBrains Mono",monospace;letter-spacing:.15em;text-transform:uppercase;cursor:pointer;
+  box-shadow:0 0 22px rgba(255,210,74,.22),0 8px 22px rgba(0,0,0,.4);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+  transition:background-color .25s,color .25s,box-shadow .25s,transform .25s;white-space:nowrap;
+}
+#gh-xmas-music:hover{background:var(--x-gold);color:#151006;box-shadow:0 0 28px rgba(255,210,74,.5);transform:translateY(-1px)}
+#gh-xmas-music.off{color:#d8d2c2;border-color:rgba(255,255,255,.25);box-shadow:0 8px 22px rgba(0,0,0,.4)}
+#gh-xmas-music.waiting{animation:gh-xm-pulse 1.8s ease-in-out infinite}
+@keyframes gh-xm-pulse{0%,100%{box-shadow:0 0 18px rgba(255,210,74,.2),0 8px 22px rgba(0,0,0,.4)}50%{box-shadow:0 0 30px rgba(255,210,74,.55),0 8px 22px rgba(0,0,0,.4)}}
+
+/* ---------- sezione Speciale Natale (dopo il footer) ---------- */
+#gh-xmas-section{
+  position:relative;overflow:hidden;border-top:1px solid rgba(255,210,74,.28);
+  background:linear-gradient(180deg,#0a2115 0%,#07170f 55%,#050f0a 100%);
+  color:var(--x-cream);font-family:Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;text-align:left;
+}
+#gh-xmas-section::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(700px 320px at 12% 0%,rgba(230,57,70,.22),transparent 65%),
+    radial-gradient(700px 320px at 88% 8%,rgba(255,210,74,.14),transparent 65%);
+}
+#gh-xmas-section::after{
+  content:"";position:absolute;left:0;right:0;top:0;height:6px;opacity:.9;
+  background:repeating-linear-gradient(135deg,#e63946 0 12px,#fff7e6 12px 24px);
+}
+#gh-xmas-section .gh-xm-wrap{position:relative;z-index:1;max-width:1120px;margin:0 auto;padding:46px 24px 24px;text-align:center}
+#gh-xmas-section .gh-xm-kicker{margin:0;font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--x-gold)}
+#gh-xmas-section .gh-xm-title{
+  margin:10px 0 0;font-family:"Mountains of Christmas",Outfit,"Segoe UI",sans-serif;font-weight:700;
+  font-size:clamp(40px,6.4vw,68px);line-height:1.02;letter-spacing:.01em;
+  background:linear-gradient(180deg,#fff8e1 0%,#ffd24a 55%,#ffb347 100%);-webkit-background-clip:text;background-clip:text;
+  color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 6px 20px rgba(255,210,74,.22));
+}
+#gh-xmas-section .gh-xm-sub{max-width:660px;margin:10px auto 0;color:#d6d3c4;font-size:16px;line-height:1.5}
+#gh-xmas-section .gh-xm-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px;text-align:left}
+#gh-xmas-section .gh-xm-card{
+  position:relative;overflow:hidden;padding:22px 20px 18px;border-radius:22px;
+  border:1px solid rgba(255,210,74,.2);background:linear-gradient(165deg,rgba(255,255,255,.06),rgba(255,255,255,.015));
+  box-shadow:0 18px 50px rgba(0,0,0,.35);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+}
+#gh-xmas-section .gh-xm-card::before{
+  content:"";position:absolute;left:0;right:0;top:0;height:4px;
+  background:linear-gradient(90deg,#e63946 0%,#ffd24a 50%,#2fbf71 100%);opacity:.9;
+}
+#gh-xmas-section .gh-xm-ico{
+  display:inline-flex;width:40px;height:40px;align-items:center;justify-content:center;font-size:22px;line-height:1;
+  border-radius:13px;background:rgba(230,57,70,.16);border:1px solid rgba(230,57,70,.35);
+}
+#gh-xmas-section h3{margin:10px 0 8px;font-family:Outfit,system-ui,sans-serif;font-weight:800;font-size:20px;line-height:1.2;color:var(--x-cream)}
+#gh-xmas-section p{margin:0;color:#c9c7ba;font-size:14px;line-height:1.5}
+#gh-xmas-section .gh-xm-clock{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0 10px}
+#gh-xmas-section .gh-xm-clock>div{background:rgba(255,210,74,.08);border:1px solid rgba(255,210,74,.22);border-radius:12px;padding:9px 4px 7px;text-align:center}
+#gh-xmas-section .gh-xm-clock b{display:block;font-family:"JetBrains Mono",monospace;font-weight:700;font-size:24px;line-height:1;color:var(--x-gold);font-variant-numeric:tabular-nums}
+#gh-xmas-section .gh-xm-clock span{display:block;margin-top:6px;font-family:"JetBrains Mono",monospace;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:#a8a698}
+#gh-xmas-section .gh-xm-note{margin-top:10px;font-size:12px;color:#aaa899}
+#gh-xmas-section .gh-xm-gifts{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+#gh-xmas-section .gh-xm-gifts a{
+  display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;
+  border:1px solid rgba(255,255,255,.09);background:rgba(255,255,255,.03);color:var(--x-cream);
+  text-decoration:none;font-weight:600;font-size:14px;transition:border-color .2s,background-color .2s,transform .2s;
+}
+#gh-xmas-section .gh-xm-gifts a:hover{border-color:rgba(255,210,74,.5);background:rgba(255,210,74,.08);transform:translateX(2px)}
+#gh-xmas-section .gh-xm-gifts a em{margin-left:auto;font-style:normal;font-family:"JetBrains Mono",monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--x-gold);white-space:nowrap}
+#gh-xmas-section .gh-xm-btn{
+  margin-top:12px;display:inline-flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:12px 18px;border-radius:999px;
+  border:1px solid var(--x-gold);background:var(--x-gold);color:#151006;font:700 11px/1 "JetBrains Mono",monospace;
+  letter-spacing:.16em;text-transform:uppercase;cursor:pointer;transition:transform .2s,box-shadow .2s,background-color .2s,color .2s;
+}
+#gh-xmas-section .gh-xm-btn:hover{transform:translateY(-1px);box-shadow:0 0 28px rgba(255,210,74,.45)}
+#gh-xmas-section .gh-xm-btn.off{background:transparent;color:var(--x-gold)}
+#gh-xmas-section .gh-xm-foot{margin:22px 0 0;font-family:"JetBrains Mono",monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#8f8d80;text-align:center}
+#gh-xmas-section .gh-xm-deco{position:absolute;bottom:28px;font-size:72px;line-height:1;pointer-events:none;user-select:none;opacity:.95;filter:drop-shadow(0 8px 22px rgba(0,0,0,.45));display:none}
+#gh-xmas-section .gh-xm-deco-l{left:3%;animation:gh-xm-float 5s ease-in-out infinite}
+#gh-xmas-section .gh-xm-deco-r{right:3%;animation:gh-xm-float 5s ease-in-out .8s infinite}
+@keyframes gh-xm-float{0%,100%{translate:0 0}50%{translate:0 -8px}}
+@media(min-width:1360px){#gh-xmas-section .gh-xm-deco{display:block}}
+@media(max-width:900px){
+  #gh-xmas-section .gh-xm-grid{grid-template-columns:1fr}
+  #gh-xmas-section .gh-xm-wrap{padding:40px 18px 26px}
+  #gh-xmas-section .gh-xm-sub{font-size:15.5px}
+}
+@media(max-width:700px){
+  html.gh-xmas{--gh-xmas-ribbon-h:34px}
+  #gh-xmas-ribbon{height:34px;font-size:9.5px;letter-spacing:.08em;gap:6px;padding:0 8px}
+  #gh-xmas-ribbon .gh-xr-end{display:none}
+  #gh-xmas-ribbon .gh-xr-long{display:none}
+  #gh-xmas-ribbon .gh-xr-short{display:inline}
+}
+@media(max-width:640px){
+  #gh-xmas-music{left:12px;bottom:74px;padding:9px 12px;font-size:9px;letter-spacing:.1em}
+  #gh-xmas-section .gh-xm-clock b{font-size:22px}
+}
+@media(prefers-reduced-motion:reduce){
+  #gh-xmas-ribbon,#gh-xmas-lights::before,#gh-xmas-lights::after,#gh-xmas-music.waiting,#gh-xmas-section .gh-xm-deco{animation:none!important}
+}
+</style>
+<script id="gh-xmas-js">
+/* GattoHub - tema di Natale: attivo dal 17/12/2026 ore 18:00 fino al 31/12/2026 (fine giornata), poi si spegne da solo. */
+(function () {
+  "use strict";
+  var START = new Date(2026, 11, 17, 18, 0, 0).getTime(); /* 17 dicembre 2026, 18:00 (ora locale) */
+  var END = new Date(2027, 0, 1, 0, 0, 0).getTime();       /* fine del 31 dicembre 2026 (ora locale) */
+  var XMAS = new Date(2026, 11, 25, 0, 0, 0).getTime();
+  var NEWYEAR = END;
+  var root = document.documentElement;
+  var active = false, starting = 0, ending = 0, cleanups = [];
+  var dom = {};
+  var wantMusic = true;
+  try { wantMusic = localStorage.getItem("gh-xmas-music") !== "off"; } catch (e) {}
+
+  function now() { return Date.now(); }
+  function byId(id) { return document.getElementById(id); }
+
+  /* ================= NEVE ================= */
+  function initSnow() {
+    var canvas = document.createElement("canvas");
+    canvas.id = "gh-xmas-snow";
+    canvas.setAttribute("aria-hidden", "true");
+    var ctx = canvas.getContext && canvas.getContext("2d");
+    document.body.appendChild(canvas);
+    if (!ctx) return { canvas: canvas, destroy: function () {} };
+    var flakes = [], w = 0, h = 0, raf = 0, last = 0;
+    var reduce = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+    function make(anywhere) {
+      var z = Math.random();
+      return {
+        x: Math.random() * w,
+        y: anywhere ? Math.random() * h : -(10 + Math.random() * 30),
+        r: 0.9 + z * 2.6,
+        vy: 22 + z * 58,
+        vx: (Math.random() - 0.5) * 18,
+        amp: 8 + Math.random() * 20,
+        ph: Math.random() * 6.2832,
+        a: 0.35 + z * 0.5
+      };
+    }
+    function draw(dt, t) {
+      ctx.clearRect(0, 0, w, h);
+      ctx.fillStyle = "#ffffff";
+      for (var i = 0; i < flakes.length; i++) {
+        var f = flakes[i];
+        if (dt > 0) {
+          f.y += f.vy * dt;
+          f.x += (f.vx + Math.sin(t * 0.0011 + f.ph) * f.amp * 0.35) * dt;
+          if (f.y > h + 6) { f.y = -6; f.x = Math.random() * w; }
+          if (f.x < -10) f.x = w + 8; else if (f.x > w + 10) f.x = -8;
+        }
+        ctx.globalAlpha = f.a;
+        ctx.beginPath();
+        ctx.arc(f.x, f.y, f.r, 0, 6.2832);
+        ctx.fill();
+      }
+      ctx.globalAlpha = 1;
+    }
+    function resize() {
+      var dpr = Math.min(window.devicePixelRatio || 1, 2);
+      w = window.innerWidth; h = window.innerHeight;
+      canvas.width = Math.max(1, Math.floor(w * dpr));
+      canvas.height = Math.max(1, Math.floor(h * dpr));
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var target = Math.max(60, Math.min(220, Math.round((w * h) / 8500)));
+      while (flakes.length < target) flakes.push(make(true));
+      if (flakes.length > target) flakes.length = target;
+      if (reduce) draw(0, 0);
+    }
+    function frame(ts) {
+      var dt = last ? Math.min(0.05, (ts - last) / 1000) : 0.016;
+      last = ts;
+      draw(dt, ts);
+      raf = window.requestAnimationFrame(frame);
+    }
+    resize();
+    window.addEventListener("resize", resize);
+    if (!reduce) raf = window.requestAnimationFrame(frame);
+    return {
+      canvas: canvas,
+      destroy: function () {
+        if (raf) window.cancelAnimationFrame(raf);
+        window.removeEventListener("resize", resize);
+      }
+    };
+  }
+
+  /* ================= MUSICA (carillon di Natale, Web Audio) ================= */
+  var BEAT = 60 / 104;
+  var NOTE = { C: 0, "C#": 1, D: 2, "D#": 3, E: 4, F: 5, "F#": 6, G: 7, "G#": 8, A: 9, "A#": 10, B: 11 };
+  function nf(name) {
+    var m = /^([A-G]#?)(\d)$/.exec(name);
+    if (!m) return 0;
+    return 440 * Math.pow(2, ((12 * (parseInt(m[2], 10) + 1) + NOTE[m[1]]) - 69) / 12);
+  }
+  function seq(str) {
+    return str.replace(/\s+/g, " ").trim().split(" ").map(function (tok) {
+      var p = tok.split(":");
+      return { f: p[0] === "R" ? 0 : nf(p[0]), b: parseFloat(p[1]) };
+    });
+  }
+  var SONGS = [
+    /* Jingle Bells (ritornello) */
+    "E4:1 E4:1 E4:2 E4:1 E4:1 E4:2 E4:1 G4:1 C4:1 D4:1 E4:4 " +
+    "F4:1 F4:1 F4:1.5 F4:.5 F4:1 E4:1 E4:1 E4:.5 E4:.5 E4:1 D4:1 D4:1 E4:1 D4:2 G4:2 " +
+    "E4:1 E4:1 E4:2 E4:1 E4:1 E4:2 E4:1 G4:1 C4:1 D4:1 E4:4 " +
+    "F4:1 F4:1 F4:1.5 F4:.5 F4:1 E4:1 E4:1 E4:.5 E4:.5 G4:1 G4:1 F4:1 D4:1 C4:4 R:2",
+    /* We Wish You a Merry Christmas */
+    "G4:1 C5:1 C5:1 D5:1 C5:1 B4:1 A4:2 A4:1 D5:1 D5:1 E5:1 D5:1 C5:1 B4:2 " +
+    "B4:1 E5:1 E5:1 F5:1 E5:1 D5:1 C5:2 A4:1 G4:1 G4:1 A4:1 D5:1 B4:1 C5:3 R:3",
+    /* Deck the Halls */
+    "G4:1 F4:1 E4:1 D4:1 C4:1 D4:1 E4:1 C4:1 D4:1 E4:1 F4:1 D4:1 E4:1 D4:1 C4:1 B3:1 C4:2 R:2 " +
+    "D4:1 E4:1 F4:1 D4:1 E4:1 F4:1 G4:1 D4:1 E4:1 F#4:1 G4:1 A4:1 B4:1 C5:1 B4:1 A4:1 G4:2 R:2 " +
+    "G4:1 F4:1 E4:1 D4:1 C4:1 D4:1 E4:1 C4:1 A4:1 A4:1 A4:1 A4:1 G4:1 F4:1 E4:1 D4:1 C4:3 R:3",
+    /* Silent Night */
+    "G4:1.5 A4:.5 G4:1 E4:3 G4:1.5 A4:.5 G4:1 E4:3 D5:2 D5:1 B4:3 C5:2 C5:1 G4:3 " +
+    "A4:2 A4:1 C5:1.5 B4:.5 A4:1 G4:1.5 A4:.5 G4:1 E4:3 A4:2 A4:1 C5:1.5 B4:.5 A4:1 G4:1.5 A4:.5 G4:1 E4:3 " +
+    "D5:2 D5:1 F5:1.5 D5:.5 B4:1 C5:2 E5:1 C5:1.5 G4:.5 E4:1 G4:1.5 F4:.5 D4:1 C4:3 R:3"
+  ];
+  var melody = [];
+  SONGS.forEach(function (s) { melody = melody.concat(seq(s)); });
+  var actx = null, master = null, playing = false, schedTimer = 0, noteIdx = 0, nextTime = 0;
+  var gestureArmed = false, gestureOff = null;
+  var VOL = 0.13;
+
+  function ensureCtx() {
+    if (actx) return true;
+    var AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return false;
+    try { actx = new AC(); } catch (e) { actx = null; return false; }
+    return true;
+  }
+  function scheduleNote(ev, when) {
+    var dur = Math.max(0.12, ev.b * BEAT);
+    var g = actx.createGain();
+    g.gain.setValueAtTime(0.0001, when);
+    g.gain.exponentialRampToValueAtTime(0.9, when + 0.025);
+    g.gain.exponentialRampToValueAtTime(0.0001, when + Math.max(0.25, dur * 1.35));
+    g.connect(master);
+    var parts = [[1, "sine", 1], [2, "sine", 0.18], [0.5, "triangle", 0.22]];
+    for (var i = 0; i < parts.length; i++) {
+      var o = actx.createOscillator(), og = actx.createGain();
+      o.type = parts[i][1];
+      o.frequency.value = ev.f * parts[i][0];
+      og.gain.value = parts[i][2];
+      o.connect(og); og.connect(g);
+      o.start(when); o.stop(when + dur * 1.4 + 0.1);
+    }
+  }
+  function tick() {
+    if (!playing || !actx) return;
+    var t = actx.currentTime;
+    if (nextTime < t - 0.3) nextTime = t + 0.05;
+    while (nextTime < t + 0.5) {
+      var ev = melody[noteIdx];
+      if (ev.f > 0) scheduleNote(ev, nextTime);
+      nextTime += ev.b * BEAT;
+      noteIdx = (noteIdx + 1) % melody.length;
+    }
+  }
+  function startScheduler() {
+    if (playing || !actx || !active || !wantMusic) return;
+    playing = true;
+    if (master) { try { master.disconnect(); } catch (e) {} }
+    master = actx.createGain();
+    master.gain.value = VOL;
+    master.connect(actx.destination);
+    noteIdx = 0;
+    nextTime = actx.currentTime + 0.1;
+    schedTimer = setInterval(tick, 120);
+    tick();
+    updateMusicUI();
+  }
+  function stopScheduler() {
+    playing = false;
+    if (schedTimer) { clearInterval(schedTimer); schedTimer = 0; }
+    if (master) { try { master.disconnect(); } catch (e) {} master = null; }
+  }
+  function playMusic() {
+    if (!active || !wantMusic) return;
+    if (!ensureCtx()) return;
+    var go = function () {
+      if (active && wantMusic && actx && actx.state === "running") startScheduler();
+      else updateMusicUI();
+    };
+    if (actx.state === "running") { startScheduler(); return; }
+    try {
+      var p = actx.resume();
+      if (p && p.then) p.then(go, function () { updateMusicUI(); }); else go();
+    } catch (e) {}
+    updateMusicUI();
+  }
+  function disarmGesture() {
+    gestureArmed = false;
+    if (gestureOff) { try { gestureOff(); } catch (e) {} gestureOff = null; }
+  }
+  function armGesture() {
+    if (gestureArmed) return;
+    gestureArmed = true;
+    var h = function (e) {
+      disarmGesture();
+      var t = e && e.target;
+      if (t && t.closest && t.closest("#gh-xmas-music, #gh-xmas-music-big")) return;
+      if (active && wantMusic && !playing) playMusic();
+    };
+    var opts = true;
+    window.addEventListener("pointerdown", h, opts);
+    window.addEventListener("keydown", h, opts);
+    window.addEventListener("touchstart", h, opts);
+    gestureOff = function () {
+      window.removeEventListener("pointerdown", h, opts);
+      window.removeEventListener("keydown", h, opts);
+      window.removeEventListener("touchstart", h, opts);
+    };
+  }
+  function toggleMusic() {
+    /* se la musica e' ancora da avviare (autoplay bloccato), il clic la avvia invece di spegnerla */
+    if (wantMusic && !playing) {
+      if (ensureCtx()) playMusic();
+      updateMusicUI();
+      return;
+    }
+    wantMusic = !wantMusic;
+    try { localStorage.setItem("gh-xmas-music", wantMusic ? "on" : "off"); } catch (e) {}
+    if (wantMusic) {
+      if (!playing) { if (ensureCtx()) { playMusic(); if (!playing) armGesture(); } }
+    } else {
+      stopScheduler();
+    }
+    updateMusicUI();
+  }
+  function updateMusicUI() {
+    var b = byId("gh-xmas-music");
+    if (b) {
+      b.textContent = !wantMusic ? "🔇 Musica OFF" : (playing ? "🎵 Musica ON" : "🎵 Musica di Natale");
+      b.classList.toggle("off", !wantMusic);
+      b.classList.toggle("waiting", wantMusic && !playing);
+      b.setAttribute("aria-pressed", playing ? "true" : "false");
+      b.setAttribute("title", !wantMusic ? "Accendi la musica di Natale" : (playing ? "Spegni la musica di Natale" : "Avvia la musica di Natale"));
+    }
+    var big = byId("gh-xmas-music-big");
+    if (big) {
+      big.textContent = !wantMusic ? "🔊 Accendi la musica" : (playing ? "🔇 Spegni la musica" : "▶ Avvia la musica");
+      big.classList.toggle("off", !wantMusic);
+    }
+  }
+
+  /* ================= COUNTDOWN ================= */
+  function pad2(n) { return n < 10 ? "0" + n : "" + n; }
+  function updateCountdown() {
+    var elD = byId("gh-xmas-d");
+    if (!elD) return;
+    var t = now(), target, label;
+    if (t < XMAS) { target = XMAS; label = "Mancano a Natale"; }
+    else if (t < NEWYEAR) { target = NEWYEAR; label = "Mancano a Capodanno"; }
+    else { target = t; label = "Buon Anno!"; }
+    var diff = Math.max(0, target - t);
+    var s = Math.floor(diff / 1000);
+    var d = Math.floor(s / 86400); s -= d * 86400;
+    var h = Math.floor(s / 3600); s -= h * 3600;
+    var m = Math.floor(s / 60); s -= m * 60;
+    var lab = byId("gh-xmas-cd-label");
+    if (lab) lab.textContent = label;
+    var vals = { "gh-xmas-d": d, "gh-xmas-h": pad2(h), "gh-xmas-m": pad2(m), "gh-xmas-s": pad2(s) };
+    for (var id in vals) { var e = byId(id); if (e) e.textContent = vals[id]; }
+  }
+
+  /* ================= DOM ================= */
+  function layout() {
+    if (!active) return;
+    var r = dom.ribbon;
+    if (r) root.style.setProperty("--gh-xmas-ribbon-h", Math.round(r.getBoundingClientRect().height || 38) + "px");
+    var l = dom.lights;
+    if (l) {
+      var hd = document.querySelector("#root header") || document.querySelector("header");
+      var top = hd ? Math.round(hd.getBoundingClientRect().bottom) : 111;
+      if (top > 20) l.style.top = top + "px";
+    }
+    var mb = dom.music;
+    if (mb) {
+      var ib = byId("gh-install-btn");
+      var show = ib && getComputedStyle(ib).display !== "none";
+      mb.style.bottom = show ? Math.round(ib.getBoundingClientRect().height + 34) + "px" : "24px";
+    }
+  }
+  function buildDom() {
+    var body = document.body;
+    var ribbon = document.createElement("div");
+    ribbon.id = "gh-xmas-ribbon";
+    ribbon.setAttribute("role", "note");
+    ribbon.innerHTML = '<span class="gh-xr-main">🎄 <b>Speciale Natale</b><span class="gh-xr-long"> · Buon Natale da GattoHub!</span><span class="gh-xr-short"> · Buon Natale!</span> 🎁</span><span class="gh-xr-end">Fino al 31 dicembre</span>';
+    body.insertBefore(ribbon, body.firstChild);
+    dom.ribbon = ribbon;
+
+    var snow = initSnow();
+    dom.snow = snow.canvas;
+    cleanups.push(snow.destroy);
+
+    var lights = document.createElement("div");
+    lights.id = "gh-xmas-lights";
+    lights.setAttribute("aria-hidden", "true");
+    body.appendChild(lights);
+    dom.lights = lights;
+
+    var mb = document.createElement("button");
+    mb.id = "gh-xmas-music";
+    mb.type = "button";
+    mb.addEventListener("click", toggleMusic);
+    body.appendChild(mb);
+    dom.music = mb;
+
+    var sec = document.createElement("section");
+    sec.id = "gh-xmas-section";
+    sec.setAttribute("data-testid", "xmas-section");
+    sec.setAttribute("aria-labelledby", "gh-xmas-title");
+    sec.innerHTML =
+      '<div class="gh-xm-wrap">' +
+        '<p class="gh-xm-kicker">✦ Speciale Natale 2026 ✦</p>' +
+        '<h2 id="gh-xmas-title" class="gh-xm-title">Buon Natale da GattoHub</h2>' +
+        '<p class="gh-xm-sub">Il sito si veste a festa: neve animata, luci colorate e musica di Natale. Scopri i regali sotto l\'albero e buone feste dalla community!</p>' +
+        '<div class="gh-xm-grid">' +
+          '<article class="gh-xm-card">' +
+            '<span class="gh-xm-ico" aria-hidden="true">🎄</span>' +
+            '<h3 id="gh-xmas-cd-label">Mancano a Natale</h3>' +
+            '<div class="gh-xm-clock" id="gh-xmas-cd" role="timer" aria-live="off">' +
+              '<div><b id="gh-xmas-d">--</b><span>giorni</span></div>' +
+              '<div><b id="gh-xmas-h">--</b><span>ore</span></div>' +
+              '<div><b id="gh-xmas-m">--</b><span>minuti</span></div>' +
+              '<div><b id="gh-xmas-s">--</b><span>secondi</span></div>' +
+            '</div>' +
+            '<p class="gh-xm-note">Il tema di Natale è attivo fino al 31 dicembre 2026, poi si spegne da solo.</p>' +
+          '</article>' +
+          '<article class="gh-xm-card">' +
+            '<span class="gh-xm-ico" aria-hidden="true">🎁</span>' +
+            '<h3>Regali sotto l\'albero</h3>' +
+            '<ul class="gh-xm-gifts">' +
+              '<li><a href="https://gattoita-lab.github.io/BlockWorld/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">🧱</span> BlockWorld <em>Gioca online</em></a></li>' +
+              '<li><a href="https://gattoita-lab.github.io/beat-rumble/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">🎵</span> Beat Rumble <em>Gioca online</em></a></li>' +
+              '<li><a href="https://gattoita-lab.github.io/zombie-slayer-3d/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">🧟</span> Zombie Slayer 3D <em>Gioca ora</em></a></li>' +
+              '<li><a href="https://gattoita-lab.github.io/pulizia-pc/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">🧹</span> Pulizia PC <em>Scarica</em></a></li>' +
+            '</ul>' +
+          '</article>' +
+          '<article class="gh-xm-card">' +
+            '<span class="gh-xm-ico" aria-hidden="true">🔔</span>' +
+            '<h3>Musica di Natale</h3>' +
+            '<p>Un carillon suona Jingle Bells, We Wish You a Merry Christmas, Deck the Halls e Silent Night.</p>' +
+            '<button type="button" id="gh-xmas-music-big" class="gh-xm-btn">🔊 Accendi la musica</button>' +
+            '<p class="gh-xm-note">Se il browser blocca l\'avvio automatico, la musica parte al primo clic o tocco sulla pagina.</p>' +
+          '</article>' +
+        '</div>' +
+        '<p class="gh-xm-foot">🎅 Fatto con neve e cioccolata calda dalla community di GattoHub</p>' +
+      '</div>' +
+      '<div class="gh-xm-deco gh-xm-deco-l" aria-hidden="true">🎅</div>' +
+      '<div class="gh-xm-deco gh-xm-deco-r" aria-hidden="true">🎄</div>';
+    body.appendChild(sec);
+    dom.section = sec;
+    var big = byId("gh-xmas-music-big");
+    if (big) big.addEventListener("click", toggleMusic);
+
+    var link = document.createElement("link");
+    link.id = "gh-xmas-font";
+    link.rel = "stylesheet";
+    link.href = "https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&display=swap";
+    document.head.appendChild(link);
+    dom.font = link;
+
+    layout();
+    updateMusicUI();
+    updateCountdown();
+  }
+
+  /* ================= ATTIVA / DISATTIVA ================= */
+  function activate() {
+    if (active) return;
+    active = true;
+    var tm = document.querySelector('meta[name="theme-color"]');
+    if (tm) { dom.themeMeta = tm; tm.setAttribute("content", "#06140d"); }
+    root.classList.add("gh-xmas");
+    buildDom();
+    var cd = setInterval(updateCountdown, 1000);
+    cleanups.push(function () { clearInterval(cd); });
+    var onResize = function () { layout(); };
+    window.addEventListener("resize", onResize);
+    cleanups.push(function () { window.removeEventListener("resize", onResize); });
+    setTimeout(function () { if (active) layout(); }, 60);
+    setTimeout(function () { if (active) layout(); }, 350);
+    setTimeout(function () { if (active) layout(); }, 1200);
+    if (wantMusic && ensureCtx()) {
+      playMusic();
+      if (!playing) armGesture();
+    }
+  }
+  function deactivate() {
+    if (!active) return;
+    active = false;
+    stopScheduler();
+    disarmGesture();
+    if (actx && actx.close) { try { actx.close(); } catch (e) {} }
+    actx = null; master = null;
+    root.classList.remove("gh-xmas");
+    root.style.removeProperty("--gh-xmas-ribbon-h");
+    if (dom.themeMeta) dom.themeMeta.setAttribute("content", "#050505");
+    for (var i = 0; i < cleanups.length; i++) { try { cleanups[i](); } catch (e) {} }
+    cleanups = [];
+    var ids = ["gh-xmas-ribbon", "gh-xmas-snow", "gh-xmas-lights", "gh-xmas-music", "gh-xmas-section", "gh-xmas-font"];
+    for (var j = 0; j < ids.length; j++) { var e = byId(ids[j]); if (e && e.parentNode) e.parentNode.removeChild(e); }
+    dom = {};
+  }
+
+  /* ================= ORARIO ================= */
+  function sync() {
+    var t = now();
+    if (t >= START && t < END) {
+      if (!active) activate();
+      if (ending) clearTimeout(ending);
+      ending = setTimeout(sync, Math.max(50, END - t));
+    } else {
+      if (active) deactivate();
+      if (ending) { clearTimeout(ending); ending = 0; }
+      if (t < START) {
+        if (starting) clearTimeout(starting);
+        starting = setTimeout(sync, Math.max(50, START - t));
+      }
+    }
+    if (starting && t >= START) starting = 0;
+  }
+  document.addEventListener("visibilitychange", function () { if (!document.hidden) sync(); });
+  window.__ghXmas = {
+    isActive: function () { return active; },
+    music: function () { return { want: wantMusic, playing: playing, ctx: actx ? actx.state : "none" }; },
+    start: START,
+    end: END
+  };
+  sync();
+})();
+</script>
+<!-- GH-XMAS-END -->
 </body></html>
